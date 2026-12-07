@@ -1,0 +1,17 @@
+{
+  "name": "undercover-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "谁是卧底 · 联机版（复用 zhengyi-yang/WhoIsTheSpy 的 465 对词库）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/flow.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
